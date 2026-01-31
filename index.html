@@ -1,4 +1,6 @@
+<!DOCTYPE html>
 <html lang="en">
+<!--Isaiah Calamba-->
 
 <head>
     <meta charset="UTF-8">
@@ -12,6 +14,9 @@
     <script src="./js/base-toggle.js"></script>
 
 
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
     <!-- CSS stylesheets -->
     <link rel="stylesheet" href="https://unicons.iconscout.com">
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
@@ -44,7 +49,7 @@
                         <a href="#home" class="nav-link">Home</a>
                     </li>
                     <li>
-                        <a href="#services" class="nav-link">Services</a>
+                        <a href="#services" class="nav-link">About</a>
                     </li>
                     <li>
                         <a href="#projects" class="nav-link">Projects</a>
@@ -53,10 +58,40 @@
                         <a href="#contact-id" class="nav-link">Contact</a>
                     </li>
                 </ul>
-                <!-- <i class="uil uil-moon toggle-btn"></i> -->
+                <span class="nav-underline" aria-hidden="true"></span>
             </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
     </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" id="close-menu" aria-label="Close navigation">
+                <i class="uil uil-times"></i>
+            </button>
+            <nav class="mobile-nav">
+                <a href="#home" class="mobile-nav-link">HOME</a>
+                <a href="#services" class="mobile-nav-link">ABOUT</a>
+                <a href="#projects" class="mobile-nav-link">PROJECTS</a>
+                <a href="#contact-id" class="mobile-nav-link">CONTACT</a>
+            </nav>
+            <div class="mobile-social">
+                <a href="https://github.com/Kaizerin" target="_blank" aria-label="GitHub">
+                    <i class="uil uil-github"></i>
+                </a>
+                <a href="https://www.facebook.com/IS4Y4/" target="_blank" aria-label="Facebook">
+                    <i class="uil uil-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/782haslzj/" target="_blank" aria-label="Instagram">
+                    <i class="uil uil-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
 
     <main>
         <section class="showcase-area" id="home">
@@ -65,21 +100,15 @@
                     <h3 class="sub-heading">Greetings, I am</h3>
                     <h1 class="heading">Isaiah Calamba</h1>
                     <p class="text">
-                        Backend-focused BSIT student crafting reliable web experiences 
-                        <br>and learning in public. Scroll to see my skills, services, and how I
-                        <br>can help on your next project.
+                        Backend-focused BSIT student crafting reliable web experiences. 
+                        Specializing in server-side development, APIs, and building systems that work.
                     </p>
                     <div class="cta">
-                        <a href="mailto:calamba.isaiah@gmail.com" class="btn">Contact me</a>
-                        <a href="./assets/Isaiah-cv.pdf" 
-                            target="_blank" 
-                            class="btn secondary-btn"
-                            download="Isaiah-cv.pdf">Download my CV</a>
+                        <a href="mailto:calamba.isaiah@gmail.com" class="btn">Contact Me</a>
                     </div>
                 </div>
                 <div class="showcase-image">
-                    <img src="./assets/profile.jpg" class="person" alt="profile">
-                    <p class="person-text"></p>
+                    <img src="./assets/profile.jpg" class="person" alt="Isaiah Calamba">
                 </div>
             </div>
         </section>
